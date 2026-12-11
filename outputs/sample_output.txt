@@ -1,0 +1,29 @@
+$ python main.py
+=== AI TIC-TAC-TOE ===
+You are X. The AI is O.
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Choose a cell (1-9): 5
+AI chooses cell 1.
+
+ O | 2 | 3
+---+---+---
+ 4 | X | 6
+---+---+---
+ 7 | 8 | 9
+
+Choose a cell (1-9): 9
+AI chooses cell 3.
+
+ O | 2 | O
+---+---+---
+ 4 | X | 6
+---+---+---
+ 7 | 8 | X
+
+[Game continues — AI has selected a corner and is evaluating the next move.]
